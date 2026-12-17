@@ -38,5 +38,11 @@ Os materiais desenvolvidos durante o projeto estão disponíveis abaixo:
 
 ## 6. Acesso aos materiais
 
-Os arquivos do projeto estão disponíveis neste repositório.
+- [Guia de Estudos Completo](./Guia%20de%20Estudos%20Completo_%20Ciberseguran%C3%A7a,%20Prote%C3%A7%C3%A3o%20de%20Dados%20e%20Gest%C3%A3o%20de%20Riscos%20em%20Intelig%C3%AAncia%20Artificial.pdf)
+
+- [Guia Cibersegurança do Básico ao Zero Trust](./Ciberseguran%C3%A7a_do_B%C3%A1sico_ao_Zero_Trust.pdf)
+
+- [Infográfico – Fundamentos da Cibersegurança](./Infogr%C3%A1fico__Fundamentos_da_Ciberseguran%C3%A7a.png)
+
+- [Mapa Mental – NotebookLM](./NotebookLM%20Mind%20Map.png)
 
