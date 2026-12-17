@@ -15,3 +15,12 @@ O NotebookLM foi orientado a atuar como um assistente de estudos, utilizando as 
 *Resposta:* [A Inteligência Artificial é uma tecnologia que impulsiona a inovação, mas também apresenta desafios relacionados à segurança cibernética e à privacidade. Seu desenvolvimento e utilização exigem gerenciamento de riscos, proteção de dados e supervisão contínua.]
 
 *Fonte:* [Estrutura de Segurança Cibernética (CSF) 2.0 — NIST]
+
+
+### Pergunta 2
+
+Pergunta: Quais são os principais riscos e desafios relacionados ao uso da Inteligência Artificial?
+
+Resposta: Os principais riscos incluem vazamento de dados, problemas de privacidade, respostas incorretas ou falsas, uso da IA para golpes e phishing, prejuízos financeiros e desafios de governança e segurança.
+
+Fonte: Fontes consultadas no NotebookLM.
