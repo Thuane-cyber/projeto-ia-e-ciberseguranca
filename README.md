@@ -24,3 +24,13 @@ Pergunta: Quais são os principais riscos e desafios relacionados ao uso da Inte
 Resposta: Os principais riscos incluem vazamento de dados, problemas de privacidade, respostas incorretas ou falsas, uso da IA para golpes e phishing, prejuízos financeiros e desafios de governança e segurança.
 
 Fonte: Fontes consultadas no NotebookLM.
+
+
+5. Materiais do projeto
+
+Os materiais desenvolvidos durante o projeto estão disponíveis abaixo:
+
+* Guia de Estudos Completo: Cibersegurança, Proteção de Dados e Gestão de Riscos em Inteligência Artificial.
+* Guia Cibersegurança do Básico ao Zero Trust.
+* Infográfico: Fundamentos da Cibersegurança.
+* Mapa Mental: NotebookLM.
